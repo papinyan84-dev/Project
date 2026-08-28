@@ -9,3 +9,4 @@ while True:
     elif game_difficulty >= 1000:
         print("Уровень эксперта")
 TEST
+test 2
